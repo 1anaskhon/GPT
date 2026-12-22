@@ -1,0 +1,17 @@
+{
+  "name": "swallow-python-learning-studio",
+  "version": "2.0.0",
+  "private": true,
+  "description": "SWALLOW — multilingual gamified Python learning PWA and Capacitor Android app",
+  "scripts": {
+    "android:sync": "cap sync android",
+    "android:build": "cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "7.4.3",
+    "@capacitor/core": "7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "7.4.3"
+  }
+}

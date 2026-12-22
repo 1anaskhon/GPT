@@ -1,0 +1,21 @@
+{
+  "id": "SWALLOW",
+  "name": "SWALLOW — Python Learning Studio",
+  "short_name": "SWALLOW",
+  "description": "Python dasturlashni o‘zbek, ingliz va rus tillarida o‘rganing.",
+  "lang": "uz",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F7FBF8",
+  "theme_color": "#16A34A",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

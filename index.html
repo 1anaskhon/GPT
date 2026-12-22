@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F7FBF8">
+  <meta name="description" content="SWALLOW — Python dasturlashni bosqichma-bosqich o‘rganing. Learn. Code. Create.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon.svg">
+  <link rel="stylesheet" href="style.css">
+  <title>SWALLOW — Learn. Code. Create.</title>
+</head>
+<body>
+  <div class="app-shell" id="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" id="brand-home" aria-label="SWALLOW home">
+        <span class="brand-mark" id="brand-mark" aria-hidden="true"></span>
+        <span class="brand-copy"><strong>SWALLOW</strong><small>Learn. Code. Create.</small></span>
+      </a>
+
+      <div class="topbar-tools">
+        <div class="top-counter streak-counter" title="Daily streak">
+          <span class="counter-icon" id="streak-icon"></span>
+          <b id="stat-streak">0</b>
+          <small data-i18n="daysShort">kun</small>
+        </div>
+        <div class="top-counter xp-counter" title="Experience points">
+          <span class="counter-icon" id="xp-icon"></span>
+          <b id="stat-xp">0</b>
+          <small>XP</small>
+        </div>
+        <div class="top-counter heart-counter" title="Hearts">
+          <span class="counter-icon" id="heart-icon"></span>
+          <b id="stat-hearts">5</b>
+        </div>
+        <label class="language-picker" aria-label="Language">
+          <span id="language-icon" aria-hidden="true"></span>
+          <select id="language-select">
+            <option value="uz">UZ</option>
+            <option value="en">EN</option>
+            <option value="ru">RU</option>
+          </select>
+        </label>
+        <button class="theme-toggle icon-button" id="theme-toggle" type="button" aria-label="Change theme"></button>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <aside class="sidebar" aria-label="Main navigation">
+        <div class="sidebar-label" data-i18n="workspace">WORKSPACE</div>
+        <button class="nav-item active" type="button" data-view="home">
+          <span class="nav-icon" data-icon="home"></span><span data-i18n="navHome">Bosh sahifa</span>
+        </button>
+        <button class="nav-item" type="button" data-view="map">
+          <span class="nav-icon" data-icon="map"></span><span data-i18n="navMap">O‘quv xaritasi</span>
+        </button>
+        <button class="nav-item" type="button" data-view="mistakes">
+          <span class="nav-icon" data-icon="book"></span><span data-i18n="navMistakes">Xatolar daftari</span>
+          <span class="nav-count" id="mistake-count">0</span>
+        </button>
+        <button class="nav-item" type="button" data-view="leaderboard">
+          <span class="nav-icon" data-icon="trophy"></span><span data-i18n="navRank">Mahalliy reyting</span>
+        </button>
+        <div class="sidebar-spacer"></div>
+        <div class="sidebar-mascot-card">
+          <div id="sidebar-mascot" aria-hidden="true"></div>
+          <strong data-i18n="sidebarTipTitle">Har kuni oz-ozdan.</strong>
+          <p data-i18n="sidebarTipBody">Kichik qadamlar katta natijaga olib boradi.</p>
+        </div>
+        <button class="nav-item settings-link" type="button" data-view="profile">
+          <span class="nav-icon" data-icon="settings"></span><span data-i18n="navSettings">Sozlamalar</span>
+        </button>
+      </aside>
+
+      <main class="main-content" id="main-content" tabindex="-1" aria-live="polite"></main>
+    </div>
+
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <button class="mobile-nav-item active" type="button" data-view="home"><span data-icon="home"></span><small data-i18n="navHome">Bosh sahifa</small></button>
+      <button class="mobile-nav-item" type="button" data-view="map"><span data-icon="map"></span><small data-i18n="navMapShort">Darslar</small></button>
+      <button class="mobile-nav-item" type="button" data-view="mistakes"><span data-icon="book"></span><small data-i18n="navMistakesShort">Xatolar</small></button>
+      <button class="mobile-nav-item" type="button" data-view="profile"><span data-icon="user"></span><small data-i18n="navProfile">Profil</small></button>
+    </nav>
+  </div>
+
+  <div class="modal-root" id="modal-root"></div>
+  <div class="toast-region" id="toast-region" role="status" aria-live="polite"></div>
+  <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+
+  <script src="lessons.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

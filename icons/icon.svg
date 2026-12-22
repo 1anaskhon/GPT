@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">SWALLOW</title>
+  <desc id="desc">A side-profile swallow with sleek swept wings, a forked tail, and a traditional four-sided Uzbek doppi.</desc>
+  <defs>
+    <linearGradient id="bg" x1="40" y1="30" x2="470" y2="490" gradientUnits="userSpaceOnUse"><stop stop-color="#16A34A"/><stop offset="1" stop-color="#15803D"/></linearGradient>
+    <linearGradient id="feather" x1="150" y1="230" x2="385" y2="385" gradientUnits="userSpaceOnUse"><stop stop-color="#314E3A"/><stop offset="1" stop-color="#091810"/></linearGradient>
+    <clipPath id="bodyClip"><path d="M126 300C161 244 230 219 291 236C327 246 348 265 376 265C389 265 401 259 420 245C408 276 382 301 348 316C331 354 296 380 253 390C208 400 163 379 139 346C126 329 120 314 126 300Z"/></clipPath>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <g transform="translate(31 -40) scale(.88)">
+    <path d="M176 326C122 363 75 422 39 474C102 452 155 413 220 364C218 345 201 332 176 326Z" fill="#07160E" stroke="#203C2A" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M199 344C173 392 162 440 166 478C204 448 248 414 302 385C256 377 221 362 199 344Z" fill="#142B1D" stroke="#294633" stroke-width="2" stroke-linejoin="round"/>
+    <ellipse cx="256" cy="296" rx="112" ry="128" transform="rotate(52 256 296)" fill="url(#feather)" clip-path="url(#bodyClip)"/>
+    <path d="M226 272C173 230 126 166 86 88C158 119 222 173 281 240C264 249 243 262 226 272Z" fill="#1A3524" stroke="#416349" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M217 258C173 223 134 177 104 126C161 160 211 202 260 247" fill="none" stroke="#708F73" stroke-width="5" stroke-linecap="round"/>
+    <path d="M213 270C170 250 141 227 117 200" fill="none" stroke="#405F47" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="332" cy="323" rx="31" ry="43" transform="rotate(18 332 323)" fill="#F0FDF4"/>
+    <path d="M327 252C340 245 355 250 363 262C353 279 337 291 317 294C323 278 327 264 327 252Z" fill="#B94D2E"/>
+    <path d="M323 192C339 176 365 176 384 191C402 206 407 230 396 250C385 270 362 279 340 271C319 263 307 244 310 223C311 211 315 200 323 192Z" fill="#0D2115"/>
+    <path d="M393 223L466 244L396 266C386 254 385 235 393 223Z" fill="#F59E0B" stroke="#B45309" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="358" cy="222" r="8" fill="#06140C"/><circle cx="361" cy="219" r="3.2" fill="#FFFFFF"/>
+    <path d="M291 205L307 163L389 163L408 205Z" fill="#111A15" stroke="#DCE4DF" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M286 201H413L420 217H279Z" fill="#090F0C" stroke="#CBD5E1" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M287 209H412M296 215l5-6 5 6m22 0 5-6 5 6m22 0 5-6 5 6m22 0 5-6 5 6m22 0 5-6 5 6" fill="none" stroke="#F8FAFC" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M307 188C298 180 299 169 309 166C319 172 319 181 307 188ZM333 184C325 175 327 165 338 162C347 170 345 180 333 184ZM365 184C374 175 372 165 361 162C352 170 354 180 365 184ZM391 188C400 180 399 169 389 166C379 172 379 181 391 188Z" fill="#F8FAFC"/>
+  </g>
+  <text x="256" y="463" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="31" font-weight="800" letter-spacing="4.3" text-anchor="middle">SWALLOW</text>
+</svg>
