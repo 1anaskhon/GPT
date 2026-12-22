@@ -35,14 +35,11 @@
           <span class="counter-icon" id="heart-icon"></span>
           <b id="stat-hearts">5</b>
         </div>
-        <label class="language-picker" aria-label="Language">
+        <div class="language-picker" id="language-picker">
           <span id="language-icon" aria-hidden="true"></span>
-          <select id="language-select">
-            <option value="uz">UZ</option>
-            <option value="en">EN</option>
-            <option value="ru">RU</option>
-          </select>
-        </label>
+          <button class="language-trigger" id="language-trigger" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="language-menu">UZ <span class="language-chevron" aria-hidden="true"></span></button>
+          <div class="language-menu" id="language-menu" role="menu" aria-label="Choose language" hidden></div>
+        </div>
         <button class="theme-toggle icon-button" id="theme-toggle" type="button" aria-label="Change theme"></button>
       </div>
     </header>
